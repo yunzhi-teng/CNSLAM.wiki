@@ -1,15 +1,14 @@
-## 2 Tslam
+### 2 Tslam
 It is a naive slam project (monocular)
-
-### Feature
+#### Feature
 - estimate pose using pnp(3D--2D)
 - triangulate new 3D map point
 - BA(for each frame or all frames or choosed frames)
-### Data structure
-- Tslam:
+#### Data structure
+- Tslam: 
 - Mappoint:
 - Keyframe:
-- Frameprocessing: including a Keyframe and a map from 2d keypoint in this keyframe to mappoint
-### pipeline
+- Frameprocessing: including a Keyframe and a map from 2d keypoint in this keyframe to mappoint 
+#### pipeline
 - initialize
 - addframe
