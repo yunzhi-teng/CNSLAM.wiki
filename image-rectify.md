@@ -1,0 +1,1 @@
+rotate two camera so that they are aligned to be coplanar
