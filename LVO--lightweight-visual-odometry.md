@@ -12,3 +12,4 @@ Ligntweight Visual Odometry (monocular)
 - estimate R and t by decomposing essential matrix
 - compute camera's world coordinate : Now the R and t are relative transformation between the two frames. We need to derive where the camera is in world coordinate system.
 - \[optional\] triangulate and per frame bundle adjustment
+#### Result
