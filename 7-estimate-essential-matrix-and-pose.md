@@ -1,4 +1,5 @@
-### Estimate E
+### Estimate E  
+DLT method with constraints on singular values
 todo add RANSAC
 - input normalized corresponding points (at least 8)
 - set Ae = 0
